@@ -1,0 +1,103 @@
+═══════════════════════════════════════════════════════════════════════════════
+  STAP-VOOR-STAP: PROJECT UPLOADEN NAAR GITHUB MET GITHUB DESKTOP
+═══════════════════════════════════════════════════════════════════════════════
+
+📥 STAP 1: INSTALLEER GITHUB DESKTOP
+────────────────────────────────────────────────────────────────────────────────
+1. Ga naar: https://desktop.github.com
+2. Klik op "Download for macOS"
+3. Open het gedownloade bestand
+4. Sleep GitHub Desktop naar je Applications folder
+5. Open GitHub Desktop vanuit je Applications
+
+
+🔐 STAP 2: LOGIN IN GITHUB DESKTOP
+────────────────────────────────────────────────────────────────────────────────
+1. Open GitHub Desktop
+2. Klik op "Sign in to GitHub.com"
+3. Je browser opent - login met je GitHub account
+4. Klik "Authorize desktop"
+5. Terug naar GitHub Desktop - je bent nu ingelogd
+
+
+📦 STAP 3: CLONE JE LEGE REPOSITORY
+────────────────────────────────────────────────────────────────────────────────
+1. Klik in GitHub Desktop op: "File" → "Clone Repository..."
+2. Je ziet een lijst met je repositories
+3. Zoek en selecteer: "infobadlakenshop-sys/opnieuw"
+4. Kies waar je het wilt opslaan (bijv. Desktop)
+5. Klik "Clone"
+6. Wacht tot het klaar is
+
+
+📁 STAP 4: KOPIEER PROJECT BESTANDEN
+────────────────────────────────────────────────────────────────────────────────
+Nu moet je de juiste bestanden naar de gekloonde map kopiëren.
+
+De gekloonde map staat op de locatie die je hebt gekozen (bijv. Desktop/opnieuw)
+
+✅ KOPIEER DEZE FOLDERS (hele folders met alles erin):
+   □ app/
+   □ components/
+   □ lib/
+   □ hooks/
+   □ public/
+   □ supabase/
+
+✅ KOPIEER DEZE LOSSE BESTANDEN:
+   □ .env
+   □ .eslintrc.json
+   □ .gitignore
+   □ components.json
+   □ next-env.d.ts
+   □ next.config.js
+   □ package.json
+   □ package-lock.json
+   □ postcss.config.js
+   □ tailwind.config.ts
+   □ tsconfig.json
+
+❌ KOPIEER DEZE NIET (deze zijn te groot of tijdelijk):
+   ✗ node_modules/
+   ✗ out/
+   ✗ .next/
+   ✗ .bolt/
+
+
+📤 STAP 5: COMMIT EN PUSH
+────────────────────────────────────────────────────────────────────────────────
+1. Ga terug naar GitHub Desktop
+2. Je ziet nu alle bestanden in de linker lijst
+3. Onderaan links staat een veld "Summary (required)"
+4. Typ daar: "Initial commit - badlakenshop website"
+5. Klik op de blauwe knop "Commit to main"
+6. Klik nu op "Push origin" (rechtsboven)
+7. Wacht tot het uploaden klaar is
+
+
+✅ STAP 6: CONTROLEER OF HET GELUKT IS
+────────────────────────────────────────────────────────────────────────────────
+1. Ga naar: https://github.com/infobadlakenshop-sys/opnieuw
+2. Je zou nu al je bestanden moeten zien!
+3. Klaar! 🎉
+
+
+═══════════════════════════════════════════════════════════════════════════════
+  PROBLEMEN? CHECK DIT:
+═══════════════════════════════════════════════════════════════════════════════
+
+❓ "Ik kan 'opnieuw' niet vinden bij Clone Repository"
+   → Klik op de "Refresh" knop of herstart GitHub Desktop
+
+❓ "Push origin knop is grijs"
+   → Je moet eerst committen (stap 5, punten 3-5)
+
+❓ "Uploaden duurt heel lang"
+   → Dat is normaal bij de eerste keer, er worden veel bestanden geüpload
+   → Laat het gewoon doorlopen
+
+❓ "Error bij push"
+   → Check of je internet verbinding hebt
+   → Probeer nogmaals op "Push origin" te klikken
+
+═══════════════════════════════════════════════════════════════════════════════

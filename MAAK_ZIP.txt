@@ -1,0 +1,36 @@
+HOE JE ZELF EEN KLEINE ZIP MAAKT (< 25MB)
+==========================================
+
+STAP 1: Open Terminal/Command Prompt in je project folder
+
+STAP 2: Voer dit commando uit:
+
+Voor Windows (PowerShell):
+--------------------------
+Compress-Archive -Path app,components,hooks,lib,supabase,package.json,package-lock.json,tsconfig.json,next.config.js,tailwind.config.ts,postcss.config.js,components.json,.gitignore,.eslintrc.json -DestinationPath github-upload.zip -Force
+
+
+Voor Mac/Linux:
+---------------
+tar -czf github-upload.tar.gz app components hooks lib supabase package.json package-lock.json tsconfig.json next.config.js tailwind.config.ts postcss.config.js components.json .gitignore .eslintrc.json
+
+
+STAP 3: Check de grootte
+-------------------------
+- Je zou een bestand van ~130KB moeten hebben
+- Dit bevat ALLEEN code, geen afbeeldingen
+
+
+STAP 4: Upload naar GitHub
+---------------------------
+- Pak het uit in een lege folder
+- Run: npm install
+- Voeg later handmatig de public/images folder toe (die is te groot)
+
+
+WAAROM DIT WERKT:
+-----------------
+- Alleen code wordt gecomprimeerd
+- Geen node_modules, .next, of afbeeldingen
+- Alle configuratie bestanden zijn meegenomen
+- Supabase migrations zijn meegenomen
